@@ -183,24 +183,30 @@ class _ProfileScreenState extends State<ProfileScreen> {
                     ),
                   ],
                 ),
+
+                //buttons
                 const SizedBox(
                   height: 20,
                 ),
+
                 const ProfileCard(
                   icon: Icons.wallet,
                   title: "My Wallet",
                   color: kMainColor,
                 ),
+
                 const ProfileCard(
                   icon: Icons.settings,
                   title: "Settings",
                   color: kMainColor,
                 ),
+
                 const ProfileCard(
                   icon: Icons.download,
                   title: "Export Data",
                   color: kMainColor,
                 ),
+                
                 GestureDetector(
                   onTap: () {
                     _showBottomSheet(context);
